@@ -44,7 +44,7 @@ class RolePermissionSeeder extends Seeder
         $membre = Role::findOrCreate('membre');
         $membre->givePermissionTo(['view own account']);
 
-        //$superAdmin = Role::findOrCreate('superAdmin');
+        Role::findOrCreate('superAdmin');
 
 
     }
